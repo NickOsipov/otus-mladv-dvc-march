@@ -5,8 +5,8 @@ stages:
     deps:
     - path: data/winequality-red.csv
       hash: md5
-      md5: 8ac5688be7ee88f6ed367b8d978efc0f
-      size: 91999
+      md5: 0b81800130f2788c9bd921201dc25b47
+      size: 91889
     - path: src/train.py
       hash: md5
       md5: 175835ca849a40472e5d4dee51d2f7e3
@@ -14,9 +14,9 @@ stages:
     outs:
     - path: metrics.csv
       hash: md5
-      md5: cb59f91b18c955c2ff770754078e4d8e
-      size: 31
+      md5: c0668f33e9e9bbad15a43ec8f28fd758
+      size: 41
     - path: models/model.joblib
       hash: md5
-      md5: e5fedc86f1af419c45102196f5378ba9
-      size: 3432481
+      md5: d0da909aeb1a546012c3d6fb90e98a4d
+      size: 3468193
