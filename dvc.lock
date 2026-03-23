@@ -9,14 +9,14 @@ stages:
       size: 91891
     - path: src/train.py
       hash: md5
-      md5: 175835ca849a40472e5d4dee51d2f7e3
-      size: 3586
+      md5: 1a7eca73446e6ddd8980109a951d0b5b
+      size: 3587
     outs:
     - path: metrics.csv
       hash: md5
-      md5: 69c939b08a95cfa47609a03ce8cb3578
-      size: 54
+      md5: cccdcf2819a26653d3c6cc082e39214c
+      size: 41
     - path: models/model.joblib
       hash: md5
-      md5: 91a9109df2a356742513e0431aafc4ae
-      size: 3469489
+      md5: adf29d96542e1709796e157313494cea
+      size: 34857025
