@@ -956,10 +956,10 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "dvc", extras = ["s3"], specifier = ">=3.67.0" },
-    { name = "loguru", specifier = ">=0.7.3" },
-    { name = "pandas", specifier = ">=3.0.1" },
-    { name = "scikit-learn", specifier = ">=1.8.0" },
+    { name = "dvc", extras = ["s3"], specifier = "==3.67.0" },
+    { name = "loguru", specifier = "==0.7.3" },
+    { name = "pandas", specifier = "==3.0.1" },
+    { name = "scikit-learn", specifier = "==1.8.0" },
 ]
 
 [[package]]
