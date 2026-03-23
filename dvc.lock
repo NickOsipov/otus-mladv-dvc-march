@@ -1,0 +1,22 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python3 src/train.py
+    deps:
+    - path: data/winequality-red.csv
+      hash: md5
+      md5: 8ac5688be7ee88f6ed367b8d978efc0f
+      size: 91999
+    - path: src/train.py
+      hash: md5
+      md5: 175835ca849a40472e5d4dee51d2f7e3
+      size: 3586
+    outs:
+    - path: metrics.csv
+      hash: md5
+      md5: cb59f91b18c955c2ff770754078e4d8e
+      size: 31
+    - path: models/model.joblib
+      hash: md5
+      md5: e5fedc86f1af419c45102196f5378ba9
+      size: 3432481
