@@ -1,0 +1,11 @@
+stages:
+  train:
+    cmd: python3 src/train.py
+    deps:
+    - data/winequality-red.csv
+    - src/train.py
+    outs:
+    - models/model.joblib
+    metrics:
+    - metrics.csv:
+        cache: false
